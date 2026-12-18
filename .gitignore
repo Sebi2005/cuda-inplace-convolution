@@ -1,0 +1,22 @@
+# CLion settings
+.idea/
+
+# Build directories
+cmake-build*/
+build/
+
+# Compiled files
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.cubin
+*.ptx
+
+# Generated input and output matrices
+/date.txt
+/reference.txt
+/output.txt
